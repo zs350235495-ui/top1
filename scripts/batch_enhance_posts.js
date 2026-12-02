@@ -105,7 +105,7 @@ const authorJson = {
         "url": "https://jichangtop1.com/"
     },
     "sameAs": [
-        "https://t.me/huanqiuti8899",
+        "https://t.me/swbl1100",
         "https://github.com/zs350235495-ui/top1"
     ]
 };

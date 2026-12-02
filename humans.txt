@@ -2,7 +2,7 @@
 Site: 机场 TOP1·网络基准评测实验室
 Role: Network Infrastructure Evaluation & SLA Benchmarking
 Contact: huanqiuti1@gmail.com
-Telegram: https://t.me/huanqiuti8899
+Telegram: https://t.me/swbl1100
 GitHub: https://github.com/zs350235495-ui/top1
 Location: Global Network Probes (Hong Kong, Tokyo, Singapore, US, Frankfurt)
 
